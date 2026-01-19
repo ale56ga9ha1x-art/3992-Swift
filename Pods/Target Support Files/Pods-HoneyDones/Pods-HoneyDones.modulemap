@@ -1,0 +1,6 @@
+framework module Pods_HoneyDones {
+  umbrella header "Pods-HoneyDones-umbrella.h"
+
+  export *
+  module * { export * }
+}
